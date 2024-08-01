@@ -1,5 +1,3 @@
-# Performing Calculations (Expression Language)
-		
 <p><blockquote style="color: darkorange;">This article is part of the assessment builder guide. You will require administration access to view the pages mentioned in this article.</blockquote></p>
 
 <p>The assessment builder is capable of performing complex calculations. This can be use to calculate scores or to alter the visible questions all based on answers to the questions posed in the assessment. The calculations that can be performed are similar to those that are possible in a spreadsheet, but have been simplified for clarity.</p>
