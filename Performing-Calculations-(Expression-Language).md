@@ -6,12 +6,13 @@
 
 <table border="1" cellspacing="2">
 <tbody>
-<tr><td valign="center"><p><strong>Operator</strong></p></td><td><strong>Meaning</strong></td></tr>
-<tr><td valign="center"><p>+</p></td><td>Addition</td></tr>
-<tr><td valign="center"><p>-</p></td><td>Subtraction</td></tr>
-<tr><td valign="center"><p>*</p></td><td>Multiplication</td></tr>
-<tr><td valign="center"><p>/</p></td><td>Division</td></tr>
-</tbody></table>
+<tr><th>Operator</th><th>Meaning</th></tr>
+<tr><td>+</td><td>Addition</td></tr>
+<tr><td>-</td><td>Subtraction</td></tr>
+<tr><td>*</td><td>Multiplication</td></tr>
+<tr><td>/</td><td>Division</td></tr>
+</tbody>
+</table>
 
 <p><br></p>
 
