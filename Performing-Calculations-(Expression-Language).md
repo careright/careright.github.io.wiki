@@ -4,13 +4,14 @@
 
 <p>Each element in an assessment has a name. A calculation can use the values entered by the user into those fields by referencing the name. The following operations can be performed in a calculation.</p>
 
-<table border="1" cellspacing="2" style="margin-right: calc(14%); width: 86%;">
+<table border="1" cellspacing="2">
 <tbody>
-<tr><td valign="center"><p><strong>Operator</strong></p></td><td><p><strong>Meaning</strong></p></td></tr>
-<tr><td valign="center"><p>+</p></td><td><p>Addition</p></td></tr>
-<tr><td valign="center"><p>-</p></td><td><p>Subtraction</p></td></tr>
-<tr><td valign="center"><p>*</p></td><td><p>Multiplication</p></td></tr>
-<tr><td valign="center"><p>/</p></td><td><p>Division</p></td></tr></tbody></table>
+<tr><td valign="center"><p><strong>Operator</strong></p></td><td><strong>Meaning</strong></td></tr>
+<tr><td valign="center"><p>+</p></td><td>Addition</td></tr>
+<tr><td valign="center"><p>-</p></td><td>Subtraction</td></tr>
+<tr><td valign="center"><p>*</p></td><td>Multiplication</td></tr>
+<tr><td valign="center"><p>/</p></td><td>Division</td></tr>
+</tbody></table>
 
 <p><br></p>
 
