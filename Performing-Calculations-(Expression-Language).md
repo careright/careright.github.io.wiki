@@ -6,11 +6,11 @@
 
 <table border="1" cellspacing="2" style="margin-right: calc(14%); width: 86%;">
 <tbody>
-<tr><td valign="center"><p style="text-align: center;"><strong>Operator</strong></p></td><td style="width: 78.9826%;" valign="center"><p><strong>Meaning</strong></p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">+</p></td><td style="width: 78.9826%;" valign="center"><p>Addition</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">-</p></td><td style="width: 78.9826%;" valign="center"><p>Subtraction</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">*</p></td><td style="width: 78.9826%;" valign="center"><p>Multiplication</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">/</p></td><td style="width: 78.9826%;" valign="center"><p>Division</p></td></tr></tbody></table>
+<tr><td valign="center"><p><strong>Operator</strong></p></td><td style="width: 78.9826%;" valign="center"><p><strong>Meaning</strong></p></td></tr>
+<tr><td valign="center"><p>+</p></td><td style="width: 78.9826%;" valign="center"><p>Addition</p></td></tr>
+<tr><td valign="center"><p>-</p></td><td style="width: 78.9826%;" valign="center"><p>Subtraction</p></td></tr>
+<tr><td valign="center"><p>*</p></td><td style="width: 78.9826%;" valign="center"><p>Multiplication</p></td></tr>
+<tr><td valign="center"><p>/</p></td><td style="width: 78.9826%;" valign="center"><p>Division</p></td></tr></tbody></table>
 
 <p><br></p>
 
@@ -18,15 +18,15 @@
 <pre>(field1+field2)*27</pre>
 <p>The calculation system can also be used to make decisions. These are done using comparison operators.</p>
 
-<table border="1" cellspacing="2" style="margin-right: calc(14%); width: 86%;"><tbody><tr><td style="width: 20.4284%; background-color: rgb(204, 204, 204);" valign="center"><p style="text-align: center;"><strong>Operator</strong></p></td><td style="width: 79.4377%; background-color: rgb(204, 204, 204);" valign="center"><p><strong>Meaning</strong></p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">=</p></td><td valign="center"><p>Equal to</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">&lt;&gt;</p></td><td valign="center"><p>Does not equal</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">&lt;</p></td><td valign="center"><p>Less than</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">&lt;=</p></td><td valign="center"><p>Less than or equal to</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">&gt;</p></td><td valign="center"><p>Greater than</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">&gt;=</p></td><td valign="center"><p>Greater than or equal to</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">and</p></td><td valign="center"><p>both conditions are true</p><p>For example:&nbsp;</p><p>gender=&#39;M&#39; and age &gt; 50</p></td></tr>
-<tr><td valign="center"><p style="text-align: center;">or</p></td><td valign="center"><p>either condition is true</p><p>For example:&nbsp;</p><p>gender=&#39;M&#39; or (age &lt; 50 and age &gt; 90)</p></td></tr></tbody></table>
+<table border="1" cellspacing="2" style="margin-right: calc(14%); width: 86%;"><tbody><tr><td style="width: 20.4284%; background-color: rgb(204, 204, 204);" valign="center"><p><strong>Operator</strong></p></td><td style="width: 79.4377%; background-color: rgb(204, 204, 204);" valign="center"><p><strong>Meaning</strong></p></td></tr>
+<tr><td valign="center"><p>=</p></td><td valign="center"><p>Equal to</p></td></tr>
+<tr><td valign="center"><p>&lt;&gt;</p></td><td valign="center"><p>Does not equal</p></td></tr>
+<tr><td valign="center"><p>&lt;</p></td><td valign="center"><p>Less than</p></td></tr>
+<tr><td valign="center"><p>&lt;=</p></td><td valign="center"><p>Less than or equal to</p></td></tr>
+<tr><td valign="center"><p>&gt;</p></td><td valign="center"><p>Greater than</p></td></tr>
+<tr><td valign="center"><p>&gt;=</p></td><td valign="center"><p>Greater than or equal to</p></td></tr>
+<tr><td valign="center"><p>and</p></td><td valign="center"><p>both conditions are true</p><p>For example:&nbsp;</p><p>gender=&#39;M&#39; and age &gt; 50</p></td></tr>
+<tr><td valign="center"><p>or</p></td><td valign="center"><p>either condition is true</p><p>For example:&nbsp;</p><p>gender=&#39;M&#39; or (age &lt; 50 and age &gt; 90)</p></td></tr></tbody></table>
 
 
 <h2>Functions</h2><p>Simple numeric calculations can be performed using the basic arithmetic operators above, however sometimes they are not enough. That is why the system also includes a set of built in functions that augment the abilities of the calculation system. These functions are as follows&nbsp;</p><table border="1" cellspacing="2"><tbody><tr><td style="background-color: rgb(204, 204, 204);" valign="center" width="17.68033946251768%"><p><strong>Function</strong></p></td><td style="background-color: rgb(204, 204, 204);" valign="center" width="82.31966053748232%"><p><strong>Description</strong></p></td></tr>
