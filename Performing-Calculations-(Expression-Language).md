@@ -42,11 +42,22 @@ Simple numeric calculations can be performed using the basic arithmetic operator
 <tr><td valign="center"><p>if</p></td><td valign="center"><p>Returns one of two values depending on the value of the first.</p><p>Example:</p><p>if(field1=10, &#39;it was ten&#39;, &#39;not ten&#39;)</p></td></tr>
 <tr><td valign="center"><p>number</p></td><td valign="center"><p>Converts the value of a given field into a number regardless of weather it is defined to contain numbers. If the field does not contain a valid number it returns 0</p></td></tr>
 <tr><td valign="center"><p>decode</p></td><td valign="center"><p>Decode can be used transform one value into another.</p><p>For example:&nbsp;</p><p>&nbsp; decode(field1, &#39;a&#39;, 1, &#39;b&#39;, 2, &#39;c&#39;, 3)</p><p>This will transform the value of field1 such that if it contains an &lsquo;a&rsquo; it should be interpreted as 1, &lsquo;b&rsquo; as 2 and &lsquo;c&rsquo; becomes 3&nbsp;</p></td></tr>
-<tr><td valign="center"><p>fixed</p></td><td valign="center"><p>Formats a numeric result with the specified number of decimal places</p><p>For example:&nbsp;</p><p>&nbsp; Fixed(field1, 2)</p></td></tr>
-<tr><td valign="center"><p>code</p></td><td valign="center"><p>Returns the generic code value for the specified table and code</p><p>For example:&nbsp;</p><p>code(&#39;Application&#39;, &#39;Patient&#39;)</p><p>will return the system defined term for a patient&nbsp;</p></td></tr>
-<tr><td valign="center"><p>hasvalue</p></td><td valign="center"><p>Returns true if the specified field has a value</p></td></tr>
-<tr><td valign="center"><p>not</p></td><td valign="center"><p>Inverts the value of passed expression</p><p>For example:&nbsp;</p><p>not(gender=&#39;M&#39;)</p><p>will return true for any value of gender other than &lsquo;M&rsquo;</p></td></tr>
-<tr><td>concat</td><td>Concat will joins strings (text) together. E..g concat(&#39;C&#39;,&#39;A&#39;,&#39;T&#39;) returns the string &#39;CAT&#39;. The parameters can be an expression.</td></tr></tbody></table><p>If you are using Radio Boxes for a questionnaire and wish to calculate a score from the values, you need to use the NUMBER() function to change the value from a TEXT STRING to a NUMBER.</p><p>Your calculation code will look something like this:&nbsp;</p><pre><em>number(radio_field_1)+number(radio_field_2)</em></pre>
+<tr><td valign="center"><p>fixed</p></td><td valign="center"><p>Formats a numeric result with the specified number of decimal places</p><p>For example: <code>fixed(field1, 2)</code></p></td></tr>
+<tr><td valign="center">code</td><td valign="center">
+<p>Returns the generic code value for the specified table and code</p><p>For example: <code>code("Application", "Patient")</code> will return the system defined term for a patient</p>
+</td></tr>
+<tr><td valign="center">hasvalue</td><td valign="center"><p>Returns true if the specified field has a value</p></td></tr>
+<tr><td valign="center">not</td><td valign="center"><p>Inverts the value of passed expression</p><p>For example:&nbsp;</p><p>not(gender=&#39;M&#39;)</p><p>will return true for any value of gender other than &lsquo;M&rsquo;</p></td></tr>
+<tr><td>concat</td><td>Concat will joins strings (text) together. E..g concat(&#39;C&#39;,&#39;A&#39;,&#39;T&#39;) returns the string &#39;CAT&#39;. The parameters can be an expression.</td></tr>
+</tbody>
+</table>
+
+If you are using Radio Boxes for a questionnaire and wish to calculate a score from the values, you need to use the NUMBER() function to change the value from a TEXT STRING to a NUMBER.
+
+Your calculation code will look something like this:
+```
+number(radio_field_1)+number(radio_field_2)
+```
 
 ## Advanced Functions
 
