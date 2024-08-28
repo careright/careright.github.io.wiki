@@ -1,8 +1,8 @@
 <p><blockquote style="color: darkorange;">This article is part of the assessment builder guide. You will require administration access to view the pages mentioned in this article.</blockquote></p>
 
-<p>The assessment builder is capable of performing complex calculations. This can be use to calculate scores or to alter the visible questions all based on answers to the questions posed in the assessment. The calculations that can be performed are similar to those that are possible in a spreadsheet, but have been simplified for clarity.</p>
+The assessment builder is capable of performing complex calculations. This can be use to calculate scores or to alter the visible questions all based on answers to the questions posed in the assessment. The calculations that can be performed are similar to those that are possible in a spreadsheet, but have been simplified for clarity.
 
-<p>Each element in an assessment has a name. A calculation can use the values entered by the user into those fields by referencing the name. The following operations can be performed in a calculation.</p>
+Each element in an assessment has a name. A calculation can use the values entered by the user into those fields by referencing the name. The following operations can be performed in a calculation.
 
 <table>
 <tbody>
@@ -14,11 +14,10 @@
 </tbody>
 </table>
 
-<p><br></p>
+Calculations may also contain parenthesis to alter the order in which the expression is evaluated.
+For example: `(field1+field2)*27`
 
-<p>Calculations may also contain parenthesis to alter the order in which the expression is evaluated.&nbsp;</p><p>For example:&nbsp;</p>
-<pre>(field1+field2)*27</pre>
-<p>The calculation system can also be used to make decisions. These are done using comparison operators.</p>
+The calculation system can also be used to make decisions. These are done using comparison operators.
 
 <table>
 <tbody>
