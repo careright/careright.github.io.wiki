@@ -48,7 +48,7 @@ Simple numeric calculations can be performed using the basic arithmetic operator
 </td></tr>
 <tr><td valign="center">hasvalue</td><td valign="center"><p>Returns true if the specified field has a value</p></td></tr>
 <tr><td valign="center">not</td><td valign="center"><p>Inverts the value of passed expression</p><p>For example:&nbsp;</p><code>not(gender="M")</code></p><p>will return true for any value of gender other than &lsquo;M&rsquo;</p></td></tr>
-<tr><td>concat</td><td>Concat will joins strings (text) together. E..g concat("C","A","T") returns the string "CAT". The parameters can be an expression.</td></tr>
+<tr><td>concat</td><td>Concat will joins strings (text) together. E..g `concat("C","A","T")` returns the string `"CAT"`. The parameters can be an expression.</td></tr>
 </tbody>
 </table>
 
