@@ -63,20 +63,21 @@ number(radio_field_1)+number(radio_field_2)
 
 Contact Clintel for details on usage of the following functions:
 
+<table>
 <tbody>
-<tr><td><p>case</p></td><td><p>hour</p></td></tr>
-<tr><td><p>contains</p></td><td><p>lower</p></td></tr>
-<tr><td><p>datediff</p></td><td><p>minute</p></td></tr>
-<tr><td><p>day</p></td><td><p>month</p></td></tr>
-<tr><td><p>dayname</p></td><td><p>monthname</p></td></tr>
-<tr><td><p>dayofweek</p></td><td><p>not</p></td></tr>
-<tr><td><p>dayord</p></td><td><p>now</p></td></tr>
-<tr><td><p>disable</p></td><td><p>pow</p></td></tr>
-<tr><td><p>enable</p></td><td><p>set</p></td></tr>
-<tr><td><p>endswith</p></td><td><p>startswith</p></td></tr>
-<tr><td><p>error</p></td><td><p>string</p></td></tr>
-<tr><td><p>errorif</p></td><td><p>upper</p></td></tr>
-<tr><td><p>formatdate</p></td><td><p>year</p></td></tr>
+<tr><td>case</td><td>hour</td></tr>
+<tr><td>contains</td><td>lower</td></tr>
+<tr><td>datediff</td><td>minute</td></tr>
+<tr><td>day</td><td>month</td></tr>
+<tr><td>dayname</td><td>monthname</td></tr>
+<tr><td>dayofweek</td><td>not</td></tr>
+<tr><td>dayord</td><td>now</td></tr>
+<tr><td>disable</td><td>pow</td></tr>
+<tr><td>enable</td><td>set</td></tr>
+<tr><td>endswith</td><td>startswith</td></tr>
+<tr><td>error</td><td>string</td></tr>
+<tr><td>errorif</td><td>upper</td></tr>
+<tr><td>formatdate</td><td>year</td></tr>
 </tbody></table>
 
 
