@@ -47,8 +47,8 @@ Simple numeric calculations can be performed using the basic arithmetic operator
 <p>Returns the generic code value for the specified table and code</p><p>For example: <code>code("Application", "Patient")</code> will return the system defined term for a patient</p>
 </td></tr>
 <tr><td valign="center">hasvalue</td><td valign="center"><p>Returns true if the specified field has a value</p></td></tr>
-<tr><td valign="center">not</td><td valign="center"><p>Inverts the value of passed expression</p><p>For example:&nbsp;</p><code>not(gender="M")</code></p><p>will return true for any value of gender other than &lsquo;M&rsquo;</p></td></tr>
-<tr><td>concat</td><td>Concat will joins strings (text) together. E..g `concat("C","A","T")` returns the string `"CAT"`. The parameters can be an expression.</td></tr>
+<tr><td valign="center">not</td><td valign="center"><p>Inverts the value of passed expression</p><p>For example:&nbsp;</p><code>not(gender="M")</code></p><p>will return true for any value of gender other than <code>"M"</code></p></td></tr>
+<tr><td>concat</td><td>Concat will joins strings (text) together. E..g <code>concat("C","A","T")</code> returns the string <code>"CAT"</code>. The parameters can be an expression.</td></tr>
 </tbody>
 </table>
 
