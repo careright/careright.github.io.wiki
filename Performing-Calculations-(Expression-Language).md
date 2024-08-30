@@ -63,21 +63,20 @@ number(radio_field_1)+number(radio_field_2)
 
 Contact Clintel for details on usage of the following functions:
 
-<table>
 <tbody>
-<tr><td valign="top"><p>case</p></td><td valign="top"><p>hour</p></td></tr>
-<tr><td valign="top"><p>contains</p></td><td valign="top"><p>lower</p></td></tr>
-<tr><td valign="top"><p>datediff</p></td><td valign="top"><p>minute</p></td></tr>
-<tr><td valign="top"><p>day</p></td><td valign="top"><p>month</p></td></tr>
-<tr><td valign="top"><p>dayname</p></td><td valign="top"><p>monthname</p></td></tr>
-<tr><td valign="top"><p>dayofweek</p></td><td valign="top"><p>not</p></td></tr>
-<tr><td valign="top"><p>dayord</p></td><td valign="top"><p>now</p></td></tr>
-<tr><td valign="top"><p>disable</p></td><td valign="top"><p>pow</p></td></tr>
-<tr><td valign="top"><p>enable</p></td><td valign="top"><p>set</p></td></tr>
-<tr><td valign="top"><p>endswith</p></td><td valign="top"><p>startswith</p></td></tr>
-<tr><td valign="top"><p>error</p></td><td valign="top"><p>string</p></td></tr>
-<tr><td valign="top"><p>errorif</p></td><td valign="top"><p>upper</p></td></tr>
-<tr><td valign="top"><p>formatdate</p></td><td valign="top"><p>year</p></td></tr>
+<tr><td><p>case</p></td><td><p>hour</p></td></tr>
+<tr><td><p>contains</p></td><td><p>lower</p></td></tr>
+<tr><td><p>datediff</p></td><td><p>minute</p></td></tr>
+<tr><td><p>day</p></td><td><p>month</p></td></tr>
+<tr><td><p>dayname</p></td><td><p>monthname</p></td></tr>
+<tr><td><p>dayofweek</p></td><td><p>not</p></td></tr>
+<tr><td><p>dayord</p></td><td><p>now</p></td></tr>
+<tr><td><p>disable</p></td><td><p>pow</p></td></tr>
+<tr><td><p>enable</p></td><td><p>set</p></td></tr>
+<tr><td><p>endswith</p></td><td><p>startswith</p></td></tr>
+<tr><td><p>error</p></td><td><p>string</p></td></tr>
+<tr><td><p>errorif</p></td><td><p>upper</p></td></tr>
+<tr><td><p>formatdate</p></td><td><p>year</p></td></tr>
 </tbody></table>
 
 
@@ -85,7 +84,7 @@ Contact Clintel for details on usage of the following functions:
 
 ### BMI
 
-In plain english a BMI calculation is kg/m<sup>2</sup>.
+In plain English a BMI calculation is kg/m<sup>2</sup>.
 
 However, when translating this to a calculation, you will typically need to consider the following:
 
