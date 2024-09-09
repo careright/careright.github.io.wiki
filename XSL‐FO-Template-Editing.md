@@ -1,5 +1,3 @@
-# XSL-FO Template Editing
-
 The following aspects of the default template can be tweaked to get different printing results
 
 ## Header Image
