@@ -6,6 +6,8 @@ Trigger scripts are attached to *triggerable classes*.  These classes represent 
 * Episode
 * Other
 
+Browse the [Generated Documentation](https://careright.github.io/trigger-classes/doc/).
+
 ## Script execution environment
 
 Trigger scripts run in the context of a triggerable class instance.  These class instances will have various functions available to them and each class will have its methods described below.  The script execution environment also provides some built in function to aid in development and debugging of your scripts.
