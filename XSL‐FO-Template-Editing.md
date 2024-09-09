@@ -10,7 +10,7 @@ The following aspects of the default template can be tweaked to get different pr
   </xsl:template>
 ```
 
-Change  @system_images/default@ to be the code of the system image
+Change `system_images/default` to be the code of the system image
 
 e.g.
 
