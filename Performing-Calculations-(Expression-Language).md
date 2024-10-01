@@ -98,3 +98,8 @@ The resulting function is:
 ```
 if(number(height) > 0, fixed( weight / ((height / 100) * (height / 100)), 2 ), fixed(0, 2))
 ```
+
+* `number` forces the input to be a number, not a string; so it can be compared
+* `height` must be greater than 0, otherwise when it is squared (0 x 0), the calculation will error.  `if (number(height) > 0, ...perform calculation... , ...return 0.00...)` tells the system to check the values and take one of two actions
+** `height` should not be a negative number, as this is invalid input. The above also catches this issue
+* `fixed(number, 2)` translates the calculation to a fixed number, with two decimal places
