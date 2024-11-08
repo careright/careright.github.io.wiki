@@ -107,7 +107,7 @@ Use a group box to place a set of logically related questions together
 <p><span>Title:</span><span>&nbsp;Enter the field title to be displayed</span></p>
 <p><span>Columns:&nbsp;</span><span>enter the number of columns for the field to accept – this adjusts the width of the text area</span></p>
 <p><span>Rows:&nbsp;</span><span>enter the number of rows for the field to accept – this adjusts the depth of the text area</span></p>
-<p><span>Min Length - A mimimum required input. Not applicable for Rich Text</span></p>
+<p><span>Min Length - A minimum required input. Not applicable for Rich Text</span></p>
 <p><span>Max Length - A maximum allowed input. Not applicable for Rich Text</span></p>
 <p><span>Required:</span><span>&nbsp;Yes - makes the field mandatory for user to complete before approving an assessment.</span></p>
 <p><span>Read Only:</span><span>&nbsp;Yes – indicates &nbsp;that you don’t wish the user to alter this field.</span></p>
