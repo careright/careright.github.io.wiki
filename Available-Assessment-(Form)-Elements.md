@@ -456,11 +456,20 @@ Tutorial: <a href="/help/assessments-perform-an-opv-and-oec" name="Assessments%2
 
 ### Metric
 
-<p><span><img src="//dyzz9obi78pm5.cloudfront.net/app/image/id/5c9b19896e121c1f31645f86/n/1553668488949.png" class="fr-fic fr-dib img-responsive"></span><br></p>
+This allows you to input and display Patient Measurements in an Assessment. Where a metric was not assessed, this can be indicated by the end user.
 
-<p><span>This allows you to input and display Patient Measurements in an Assessment.</span></p>
+On approval, these are written to the patient measurements.
 
-<br></td></tr>
+Supported configurations:
+
+* Required. A user must record a value or mark as not assessed.
+* Disable prefil. Requires the user to assess this metric each time, rather than pre-loading the previous measurements. 
+
+![image](https://github.com/user-attachments/assets/0f82f825-79a6-47d4-acfc-355a10a55ab8)
+
+![image](https://github.com/user-attachments/assets/5d1e2b2f-128c-434e-ae2a-ca773d87cb66)
+
+
 
 ### Consent
 
