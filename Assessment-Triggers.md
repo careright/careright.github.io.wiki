@@ -50,7 +50,7 @@ This is typically used for custom validation.
 // each of the following examples will prevent the form being saved, even as a draft
 
 // validate a text field has a specific value, error is placed on a specific field
-if (assessment.textfield1 !=='OK') {
+if (assessment.textfield1 !== 'OK') {
   assessment.add_error('textfield1', 'must have the value OK')
 }
 
